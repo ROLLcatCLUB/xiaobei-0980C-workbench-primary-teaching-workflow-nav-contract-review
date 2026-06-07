@@ -1,0 +1,31 @@
+{
+  "stage_id": "0980C_WORKBENCH_PRIMARY_TEACHING_WORKFLOW_NAV_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "checks": {
+    "source_0980B_contract_pass": true,
+    "primary_domain_count_exactly_5": true,
+    "domain_order_defined": true,
+    "task_list_label_forbidden_as_primary_menu": true,
+    "dropdown_task_types_defined": true,
+    "context_render_strip_rules_defined": true,
+    "role_policy_defined": true,
+    "scheme_resource_is_supporting_capability": true,
+    "next_stage_requires_explicit_decision": true,
+    "zip_paths_use_forward_slash": true
+  },
+  "contract_only": true,
+  "visible_ui_apply_performed": false,
+  "frontend_modified": false,
+  "backend_modified": false,
+  "runtime_modified": false,
+  "provider_called": false,
+  "provider_context_injection": false,
+  "memory_read": false,
+  "memory_write": false,
+  "registry_written": false,
+  "database_connected": false,
+  "database_written": false,
+  "route_created": false,
+  "endpoint_created": false,
+  "new_click_handler_created": false
+}
